@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="es" 
+
+<head>
+    <meta charset="UTF-8">
+    <title>Distribuidora jj - Juan Ochoa</title>
+    <link rel="stylesheet" href="estilos.css>
+</head>
+
+<body>
+   <header>
+      <img src="logo.png" alt="logo">
+      <nav>
+        <a href="index.html"> Inicio</a>
+        <a href="index.html"> Servicios</a>
+        <a href="index.html"> Direccion</a>
+        <a href="index.html"> Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>bienvenidos</h1>
+      <p>contenedido de lo que voy a vender.</p>
+    </main>
+   
+    <footer>
+       <p>&copy;2025 Mi Empresa | <a ref="privacidad.html">Privacidad</a></p>
+    </footer>
+ </body>
+ </html>
